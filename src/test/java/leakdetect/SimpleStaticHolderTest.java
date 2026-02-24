@@ -7,7 +7,7 @@ public class SimpleStaticHolderTest {
 
     @Rule
     public StaticLeakDetectorRule rule =
-            new StaticLeakDetectorRule("leakdetect");
+            new StaticLeakDetectorRule();
 
     @Test
     public void testStaticChange() {
